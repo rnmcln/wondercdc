@@ -1,0 +1,12 @@
+data/raw/
+data/clients/
+results/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+.venv/
+.ruff_cache/
+.DS_Store

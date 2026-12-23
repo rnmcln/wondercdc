@@ -1,0 +1,347 @@
+<?xml version="1.0"?>
+<page>
+<title>Multiple Cause of Death, 2018-2024, Single Race Results Form</title>
+<message><![CDATA[Totals are not available for these results due to suppression constraints. <a href="/wonder/help/faq.html#Privacy">More Information.</a>]]></message>
+<message>Rows with suppressed Deaths are hidden. Use Quick Options above to show suppressed rows.</message>
+<request><request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D157.V1-level1</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>D157.V2-level3</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>L_D157.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>L_D157.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D157.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D157.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D157.M3</value>
+	</parameter>
+	<parameter>
+		<name>VM_D157.M6_D157.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D157.M6_D157.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D157.M6_D157.V1_S</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D157.M6_D157.V42</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D157.M6_D157.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V13_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V15_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V16_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V18</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V19</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V2</name>
+		<value>C71.0
+C71.1
+C71.2
+C71.3
+C71.4
+C71.5
+C71.6
+C71.7
+C71.8
+C71.9</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V23</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V26</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V26_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V27</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V30</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V31</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V42</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V43</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V44</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V45</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V51</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V52</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V6</name>
+		<value>00</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D157.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters></request>
+<other-parameters><parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>1</value>
+	</parameter><parameter code="O_aar_pop" label="Standard Population" display="false">
+		<option value="0000" label="2000 U.S. Std. Population"/>
+		<option value="1940" label="1940 U.S. Std. Million"/>
+		<option value="1970" label="1970 U.S. Std. Million"/>
+		<option value="2000" label="2000 U.S. Std. Million"/>
+		<option value="1111" label="World Std. Million (WHO 2000-2025)"/>
+		<option value="2222" label="World Std. Million (SEGI 1960)"/>
+		<value>0000</value>
+	</parameter><parameter code="O_V30_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V2_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V25_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V15_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V27_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V31_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V13_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V1_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_aar" display="false">
+		<value>aar_none</value>
+	</parameter><parameter code="O_V9_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V16_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V26_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter></other-parameters>
+<data-table show-all-labels="false">
+<r><c l="2018" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="165"/><c v="327,167,434"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="345"/><c v="327,167,434"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="257"/><c v="327,167,434"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="161"/><c v="327,167,434"/><c v="0.0" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="41"/><c v="327,167,434"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="327,167,434"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="188"/><c v="327,167,434"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="213"/><c v="327,167,434"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="58"/><c v="327,167,434"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,357"/><c v="327,167,434"/><c v="4.7" a="c"><l v="(4.6 - 4.8)"/></c></r>
+<r><c l="2019" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="178"/><c v="328,239,523"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="356"/><c v="328,239,523"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="290"/><c v="328,239,523"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="152"/><c v="328,239,523"/><c v="0.0" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="47"/><c v="328,239,523"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="14"/><c v="328,239,523"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="149"/><c v="328,239,523"/><c v="0.0" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="157"/><c v="328,239,523"/><c v="0.0" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="74"/><c v="328,239,523"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,485"/><c v="328,239,523"/><c v="4.7" a="c"><l v="(4.6 - 4.8)"/></c></r>
+<r><c l="2020" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="171"/><c v="329,484,123"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="546"/><c v="329,484,123"/><c v="0.2" a="c"><l v="(0.2 - 0.2)"/></c></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="389"/><c v="329,484,123"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="242"/><c v="329,484,123"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="63"/><c v="329,484,123"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="329,484,123"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="184"/><c v="329,484,123"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="201"/><c v="329,484,123"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="80"/><c v="329,484,123"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,736"/><c v="329,484,123"/><c v="4.8" a="c"><l v="(4.7 - 4.9)"/></c></r>
+<r><c l="2021" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="204"/><c v="331,893,745"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="765"/><c v="331,893,745"/><c v="0.2" a="c"><l v="(0.2 - 0.2)"/></c></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="419"/><c v="331,893,745"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="261"/><c v="331,893,745"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="68"/><c v="331,893,745"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="18"/><c v="331,893,745"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="181"/><c v="331,893,745"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="185"/><c v="331,893,745"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="81"/><c v="331,893,745"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,241"/><c v="331,893,745"/><c v="4.6" a="c"><l v="(4.5 - 4.7)"/></c></r>
+<r><c l="2022" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="198"/><c v="333,287,557"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="714"/><c v="333,287,557"/><c v="0.2" a="c"><l v="(0.2 - 0.2)"/></c></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="407"/><c v="333,287,557"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="266"/><c v="333,287,557"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="58"/><c v="333,287,557"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="11"/><c v="333,287,557"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="181"/><c v="333,287,557"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="246"/><c v="333,287,557"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="112"/><c v="333,287,557"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,322"/><c v="333,287,557"/><c v="4.6" a="c"><l v="(4.5 - 4.7)"/></c></r>
+<r><c l="2023" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="196"/><c v="334,914,895"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="662"/><c v="334,914,895"/><c v="0.2" a="c"><l v="(0.2 - 0.2)"/></c></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="499"/><c v="334,914,895"/><c v="0.1" a="c"><l v="(0.1 - 0.2)"/></c></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="243"/><c v="334,914,895"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="104"/><c v="334,914,895"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="334,914,895"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="192"/><c v="334,914,895"/><c v="0.1" a="c"><l v="(0.0 - 0.1)"/></c></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="244"/><c v="334,914,895"/><c v="0.1" a="c"><l v="(0.1 - 0.1)"/></c></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="107"/><c v="334,914,895"/><c v="0.0" a="c"><l v="(0.0 - 0.0)"/></c></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,488"/><c v="334,914,895"/><c v="4.6" a="c"><l v="(4.6 - 4.7)"/></c></r>
+</data-table>
+</page>

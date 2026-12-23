@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<page>
+<title>Processing Error</title>
+<message>Location group by variables (B_1 through B_5) were found: D77.V9-level1</message>
+<message>Only national data are available for this dataset when using the WONDER web service. Please check that your query does not group results by region, division, state, county or urbanization, (B_1 through B_5), nor limit these location variables to any specific values. For more information please contact CDC WONDER customer support at cwus@cdc.gov or (888) 496-8347.</message>
+</page>

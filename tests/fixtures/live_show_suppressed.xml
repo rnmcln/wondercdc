@@ -1,0 +1,433 @@
+<?xml version="1.0"?>
+<page>
+<title>Multiple Cause of Death, 1999-2020 Results Form</title>
+<message><![CDATA[Totals are not available for these results due to suppression constraints. <a href="/wonder/help/faq.html#Privacy">More Information.</a>]]></message>
+<request><request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D77.V1-level1</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>D77.V2-level3</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D77.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D77.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D77.M3</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V1_S</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V19</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V2</name>
+		<value>C71.0
+C71.1
+C71.2
+C71.3
+C71.4
+C71.5
+C71.6
+C71.7
+C71.8
+C71.9</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V23</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V27</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V51</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V52</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V6</name>
+		<value>00</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters></request>
+<other-parameters><parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>1</value>
+	</parameter><parameter code="O_aar_pop" label="Standard Population" display="false">
+		<option value="0000" label="2000 U.S. Std. Population"/>
+		<option value="1940" label="1940 U.S. Std. Million"/>
+		<option value="1970" label="1970 U.S. Std. Million"/>
+		<option value="2000" label="2000 U.S. Std. Million"/>
+		<option value="1111" label="World Std. Million (WHO 2000-2025)"/>
+		<option value="2222" label="World Std. Million (SEGI 1960)"/>
+		<value>0000</value>
+	</parameter><parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V2_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V25_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V15_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V27_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V13_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V1_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_aar" display="false">
+		<value>aar_none</value>
+	</parameter><parameter code="O_V9_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V16_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V26_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter></other-parameters>
+<data-table show-all-labels="false">
+<r><c l="1999" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="235"/><c v="279,040,168"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="141"/><c v="279,040,168"/><c v="0.1"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="101"/><c v="279,040,168"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="68"/><c v="279,040,168"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="17"/><c v="279,040,168"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="16"/><c v="279,040,168"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="166"/><c v="279,040,168"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="240"/><c v="279,040,168"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="41"/><c v="279,040,168"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,459"/><c v="279,040,168"/><c v="4.1"/></r>
+<r><c l="2000" r="1"/><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="Suppressed"/><c v="281,421,906"/><c v="Suppressed"/></r>
+<r><c l="2001" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="215"/><c v="284,968,955"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="102"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="101"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="65"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="16"/><c v="284,968,955"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="12"/><c v="284,968,955"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="188"/><c v="284,968,955"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="219"/><c v="284,968,955"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="48"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,406"/><c v="284,968,955"/><c v="4.0"/></r>
+<r><c l="2002" r="1"/><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="Suppressed"/><c v="287,625,193"/><c v="Suppressed"/></r>
+<r><c l="2003" r="1"/><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="Suppressed"/><c v="290,107,933"/><c v="Suppressed"/></r>
+<r><c l="2004" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="190"/><c v="292,805,298"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="80"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="90"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="54"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="11"/><c v="292,805,298"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="14"/><c v="292,805,298"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="140"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="285"/><c v="292,805,298"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="25"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,717"/><c v="292,805,298"/><c v="4.0"/></r>
+<r><c l="2005" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="222"/><c v="295,516,599"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="94"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="73"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="44"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="17"/><c v="295,516,599"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="14"/><c v="295,516,599"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="164"/><c v="295,516,599"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="224"/><c v="295,516,599"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="15"/><c v="295,516,599"/><c v="Unreliable"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="12,072"/><c v="295,516,599"/><c v="4.1"/></r>
+<r><c l="2006" r="1"/><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="Suppressed"/><c v="298,379,912"/><c v="Suppressed"/></r>
+<r><c l="2007" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="146"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="66"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="77"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="43"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="16"/><c v="301,231,207"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="19"/><c v="301,231,207"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="183"/><c v="301,231,207"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="205"/><c v="301,231,207"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="16"/><c v="301,231,207"/><c v="Unreliable"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="12,233"/><c v="301,231,207"/><c v="4.1"/></r>
+<r><c l="2008" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="175"/><c v="304,093,966"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="73"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="86"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="38"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="12"/><c v="304,093,966"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="304,093,966"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="144"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="224"/><c v="304,093,966"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="24"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="12,697"/><c v="304,093,966"/><c v="4.2"/></r>
+<r><c l="2009" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="171"/><c v="306,771,529"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="83"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="99"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="54"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="15"/><c v="306,771,529"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="12"/><c v="306,771,529"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="154"/><c v="306,771,529"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="226"/><c v="306,771,529"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="31"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="13,111"/><c v="306,771,529"/><c v="4.3"/></r>
+<r><c l="2010" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="132"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="90"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="70"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="39"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="12"/><c v="308,745,538"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="12"/><c v="308,745,538"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="151"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="203"/><c v="308,745,538"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="20"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="13,196"/><c v="308,745,538"/><c v="4.3"/></r>
+<r><c l="2011" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="141"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="89"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="91"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="49"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="14"/><c v="311,591,917"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="311,591,917"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="139"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="229"/><c v="311,591,917"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="18"/><c v="311,591,917"/><c v="Unreliable"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="13,492"/><c v="311,591,917"/><c v="4.3"/></r>
+<r><c l="2012" r="1"/><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="Suppressed"/><c v="313,914,040"/><c v="Suppressed"/></r>
+<r><c l="2013" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="150"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="92"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="102"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="48"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="12"/><c v="316,128,839"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="316,128,839"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="148"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="223"/><c v="316,128,839"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="27"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="14,279"/><c v="316,128,839"/><c v="4.5"/></r>
+<r><c l="2014" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="171"/><c v="318,857,056"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="144"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="99"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="54"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="21"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="10"/><c v="318,857,056"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="176"/><c v="318,857,056"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="185"/><c v="318,857,056"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="21"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="14,881"/><c v="318,857,056"/><c v="4.7"/></r>
+<r><c l="2015" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="134"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="182"/><c v="321,418,820"/><c v="0.1"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="141"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="83"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="14"/><c v="321,418,820"/><c v="Unreliable"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="11"/><c v="321,418,820"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="175"/><c v="321,418,820"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="184"/><c v="321,418,820"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="41"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,015"/><c v="321,418,820"/><c v="4.7"/></r>
+<r><c l="2016" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="182"/><c v="323,127,513"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="231"/><c v="323,127,513"/><c v="0.1"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="221"/><c v="323,127,513"/><c v="0.1"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="116"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="23"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="12"/><c v="323,127,513"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="176"/><c v="323,127,513"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="211"/><c v="323,127,513"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="44"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,282"/><c v="323,127,513"/><c v="4.7"/></r>
+<r><c l="2017" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="169"/><c v="325,719,178"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="273"/><c v="325,719,178"/><c v="0.1"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="239"/><c v="325,719,178"/><c v="0.1"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="121"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="36"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="10"/><c v="325,719,178"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="164"/><c v="325,719,178"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="195"/><c v="325,719,178"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="48"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,240"/><c v="325,719,178"/><c v="4.7"/></r>
+<r><c l="2018" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="165"/><c v="327,167,434"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="345"/><c v="327,167,434"/><c v="0.1"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="257"/><c v="327,167,434"/><c v="0.1"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="161"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="41"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="327,167,434"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="188"/><c v="327,167,434"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="213"/><c v="327,167,434"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="58"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,357"/><c v="327,167,434"/><c v="4.7"/></r>
+<r><c l="2019" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="178"/><c v="328,239,523"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="356"/><c v="328,239,523"/><c v="0.1"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="290"/><c v="328,239,523"/><c v="0.1"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="152"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="47"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="14"/><c v="328,239,523"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="149"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="157"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="74"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,485"/><c v="328,239,523"/><c v="4.7"/></r>
+<r><c l="2020" r="10"/><c l="Cerebrum, except lobes and ventricles - Malignant neoplasms" cd="C71.0" cf="t"/><c v="171"/><c v="329,484,123"/><c v="0.1"/></r>
+<r><c l="Frontal lobe - Malignant neoplasms" cd="C71.1" cf="t"/><c v="546"/><c v="329,484,123"/><c v="0.2"/></r>
+<r><c l="Temporal lobe - Malignant neoplasms" cd="C71.2" cf="t"/><c v="389"/><c v="329,484,123"/><c v="0.1"/></r>
+<r><c l="Parietal lobe - Malignant neoplasms" cd="C71.3" cf="t"/><c v="242"/><c v="329,484,123"/><c v="0.1"/></r>
+<r><c l="Occipital lobe - Malignant neoplasms" cd="C71.4" cf="t"/><c v="63"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="Cerebral ventricle - Malignant neoplasms" cd="C71.5" cf="t"/><c v="13"/><c v="329,484,123"/><c v="Unreliable"/></r>
+<r><c l="Cerebellum - Malignant neoplasms" cd="C71.6" cf="t"/><c v="184"/><c v="329,484,123"/><c v="0.1"/></r>
+<r><c l="Brain stem - Malignant neoplasms" cd="C71.7" cf="t"/><c v="201"/><c v="329,484,123"/><c v="0.1"/></r>
+<r><c l="Overlapping lesion of brain - Malignant neoplasms" cd="C71.8" cf="t"/><c v="80"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,736"/><c v="329,484,123"/><c v="4.8"/></r>
+</data-table>
+</page>

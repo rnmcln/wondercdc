@@ -1,0 +1,425 @@
+<?xml version="1.0"?>
+<page>
+<title>Multiple Cause of Death, 1999-2020 Results Form</title>
+<message><![CDATA[Totals are not available for these results due to suppression constraints. <a href="/wonder/help/faq.html#Privacy">More Information.</a>]]></message>
+<message>Rows with zero Deaths are hidden. Use Quick Options above to show zero rows.</message>
+<message>Rows with suppressed Deaths are hidden. Use Quick Options above to show suppressed rows.</message>
+<request><request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D77.V1-level1</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>D77.V5</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D77.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D77.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D77.M3</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V1_S</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V19</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V2</name>
+		<value>C71.0
+C71.1
+C71.2
+C71.3
+C71.4
+C71.5
+C71.6
+C71.7
+C71.8
+C71.9</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V23</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V27</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V51</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V52</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V6</name>
+		<value>00</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters></request>
+<other-parameters><parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>1</value>
+	</parameter><parameter code="O_aar_pop" label="Standard Population" display="false">
+		<option value="0000" label="2000 U.S. Std. Population"/>
+		<option value="1940" label="1940 U.S. Std. Million"/>
+		<option value="1970" label="1970 U.S. Std. Million"/>
+		<option value="2000" label="2000 U.S. Std. Million"/>
+		<option value="1111" label="World Std. Million (WHO 2000-2025)"/>
+		<option value="2222" label="World Std. Million (SEGI 1960)"/>
+		<value>0000</value>
+	</parameter><parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V2_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V25_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V15_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V27_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V13_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V1_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_aar" display="false">
+		<value>aar_none</value>
+	</parameter><parameter code="O_V9_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V16_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V26_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter></other-parameters>
+<data-table show-all-labels="false">
+<r><c l="2000" r="11"/><c l="&lt; 1 year"/><c v="20"/><c v="3,805,648"/><c v="0.5"/></r>
+<r><c l="1-4 years"/><c v="100"/><c v="15,370,150"/><c v="0.7"/></r>
+<r><c l="5-14 years"/><c v="311"/><c v="41,077,577"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="217"/><c v="39,183,891"/><c v="0.6"/></r>
+<r><c l="25-34 years"/><c v="391"/><c v="39,891,724"/><c v="1.0"/></r>
+<r><c l="35-44 years"/><c v="1,076"/><c v="45,148,527"/><c v="2.4"/></r>
+<r><c l="45-54 years"/><c v="1,885"/><c v="37,677,952"/><c v="5.0"/></r>
+<r><c l="55-64 years"/><c v="2,300"/><c v="24,274,684"/><c v="9.5"/></r>
+<r><c l="65-74 years"/><c v="2,984"/><c v="18,390,986"/><c v="16.2"/></r>
+<r><c l="75-84 years"/><c v="2,435"/><c v="12,361,180"/><c v="19.7"/></r>
+<r><c l="85+ years"/><c v="693"/><c v="4,239,587"/><c v="16.3"/></r>
+<r><c l="2001" r="11"/><c l="&lt; 1 year"/><c v="15"/><c v="4,012,658"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="94"/><c v="15,285,559"/><c v="0.6"/></r>
+<r><c l="5-14 years"/><c v="294"/><c v="41,152,040"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="216"/><c v="40,213,570"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="409"/><c v="39,471,522"/><c v="1.0"/></r>
+<r><c l="35-44 years"/><c v="1,018"/><c v="45,051,752"/><c v="2.3"/></r>
+<r><c l="45-54 years"/><c v="1,922"/><c v="39,386,268"/><c v="4.9"/></r>
+<r><c l="55-64 years"/><c v="2,424"/><c v="25,105,295"/><c v="9.7"/></r>
+<r><c l="65-74 years"/><c v="2,768"/><c v="18,384,179"/><c v="15.1"/></r>
+<r><c l="75-84 years"/><c v="2,509"/><c v="12,593,618"/><c v="19.9"/></r>
+<r><c l="85+ years"/><c v="703"/><c v="4,312,494"/><c v="16.3"/></r>
+<r><c l="2002" r="11"/><c l="&lt; 1 year"/><c v="11"/><c v="3,951,461"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="109"/><c v="15,477,731"/><c v="0.7"/></r>
+<r><c l="5-14 years"/><c v="331"/><c v="41,133,838"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="201"/><c v="40,854,135"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="377"/><c v="39,349,646"/><c v="1.0"/></r>
+<r><c l="35-44 years"/><c v="992"/><c v="44,640,649"/><c v="2.2"/></r>
+<r><c l="45-54 years"/><c v="2,020"/><c v="39,992,194"/><c v="5.1"/></r>
+<r><c l="55-64 years"/><c v="2,515"/><c v="26,703,332"/><c v="9.4"/></r>
+<r><c l="65-74 years"/><c v="2,884"/><c v="18,388,535"/><c v="15.7"/></r>
+<r><c l="75-84 years"/><c v="2,382"/><c v="12,764,864"/><c v="18.7"/></r>
+<r><c l="85+ years"/><c v="734"/><c v="4,368,808"/><c v="16.8"/></r>
+<r><c l="2003" r="11"/><c l="&lt; 1 year"/><c v="15"/><c v="3,975,871"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="100"/><c v="15,616,575"/><c v="0.6"/></r>
+<r><c l="5-14 years"/><c v="328"/><c v="41,036,204"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="229"/><c v="41,388,854"/><c v="0.6"/></r>
+<r><c l="25-34 years"/><c v="397"/><c v="39,243,795"/><c v="1.0"/></r>
+<r><c l="35-44 years"/><c v="1,060"/><c v="44,154,206"/><c v="2.4"/></r>
+<r><c l="45-54 years"/><c v="1,933"/><c v="40,819,954"/><c v="4.7"/></r>
+<r><c l="55-64 years"/><c v="2,663"/><c v="28,008,945"/><c v="9.5"/></r>
+<r><c l="65-74 years"/><c v="2,792"/><c v="18,500,915"/><c v="15.1"/></r>
+<r><c l="75-84 years"/><c v="2,458"/><c v="12,896,438"/><c v="19.1"/></r>
+<r><c l="85+ years"/><c v="688"/><c v="4,466,176"/><c v="15.4"/></r>
+<r><c l="2004" r="11"/><c l="&lt; 1 year"/><c v="19"/><c v="4,014,258"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="97"/><c v="15,771,627"/><c v="0.6"/></r>
+<r><c l="5-14 years"/><c v="314"/><c v="40,865,917"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="215"/><c v="41,948,112"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="352"/><c v="39,266,556"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="889"/><c v="43,800,275"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="1,875"/><c v="41,629,930"/><c v="4.5"/></r>
+<r><c l="55-64 years"/><c v="2,703"/><c v="29,305,304"/><c v="9.2"/></r>
+<r><c l="65-74 years"/><c v="2,860"/><c v="18,667,533"/><c v="15.3"/></r>
+<r><c l="75-84 years"/><c v="2,501"/><c v="12,989,903"/><c v="19.3"/></r>
+<r><c l="85+ years"/><c v="781"/><c v="4,545,883"/><c v="17.2"/></r>
+<r><c l="2005" r="11"/><c l="&lt; 1 year"/><c v="18"/><c v="4,004,393"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="82"/><c v="15,913,007"/><c v="0.5"/></r>
+<r><c l="5-14 years"/><c v="318"/><c v="40,601,646"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="223"/><c v="42,446,169"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="372"/><c v="39,258,647"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="936"/><c v="43,505,538"/><c v="2.2"/></r>
+<r><c l="45-54 years"/><c v="1,921"/><c v="42,495,904"/><c v="4.5"/></r>
+<r><c l="55-64 years"/><c v="2,803"/><c v="30,641,497"/><c v="9.1"/></r>
+<r><c l="65-74 years"/><c v="2,900"/><c v="18,881,697"/><c v="15.4"/></r>
+<r><c l="75-84 years"/><c v="2,578"/><c v="13,074,802"/><c v="19.7"/></r>
+<r><c l="85+ years"/><c v="788"/><c v="4,693,299"/><c v="16.8"/></r>
+<r><c l="2006" r="11"/><c l="&lt; 1 year"/><c v="15"/><c v="4,041,738"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="101"/><c v="15,897,145"/><c v="0.6"/></r>
+<r><c l="5-14 years"/><c v="297"/><c v="40,577,826"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="199"/><c v="42,843,844"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="372"/><c v="39,395,179"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="856"/><c v="43,243,801"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="1,917"/><c v="43,286,159"/><c v="4.4"/></r>
+<r><c l="55-64 years"/><c v="2,884"/><c v="31,930,113"/><c v="9.0"/></r>
+<r><c l="65-74 years"/><c v="2,735"/><c v="19,203,027"/><c v="14.2"/></r>
+<r><c l="75-84 years"/><c v="2,435"/><c v="13,095,151"/><c v="18.6"/></r>
+<r><c l="85+ years"/><c v="859"/><c v="4,865,929"/><c v="17.7"/></r>
+<r><c l="2007" r="11"/><c l="&lt; 1 year"/><c v="15"/><c v="4,147,997"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="107"/><c v="15,977,965"/><c v="0.7"/></r>
+<r><c l="5-14 years"/><c v="291"/><c v="40,555,653"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="197"/><c v="43,145,815"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="358"/><c v="39,713,463"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="837"/><c v="42,796,230"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="1,891"/><c v="43,939,939"/><c v="4.3"/></r>
+<r><c l="55-64 years"/><c v="2,928"/><c v="33,128,434"/><c v="8.8"/></r>
+<r><c l="65-74 years"/><c v="2,956"/><c v="19,698,727"/><c v="15.0"/></r>
+<r><c l="75-84 years"/><c v="2,566"/><c v="13,087,439"/><c v="19.6"/></r>
+<r><c l="85+ years"/><c v="858"/><c v="5,039,545"/><c v="17.0"/></r>
+<r><c l="2008" r="11"/><c l="&lt; 1 year"/><c v="11"/><c v="4,132,735"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="114"/><c v="16,138,392"/><c v="0.7"/></r>
+<r><c l="5-14 years"/><c v="295"/><c v="40,636,257"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="211"/><c v="43,391,492"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="354"/><c v="40,207,473"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="828"/><c v="42,192,486"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="1,988"/><c v="44,460,447"/><c v="4.5"/></r>
+<r><c l="55-64 years"/><c v="3,120"/><c v="34,157,063"/><c v="9.1"/></r>
+<r><c l="65-74 years"/><c v="3,096"/><c v="20,505,679"/><c v="15.1"/></r>
+<r><c l="75-84 years"/><c v="2,532"/><c v="13,076,102"/><c v="19.4"/></r>
+<r><c l="85+ years"/><c v="937"/><c v="5,195,840"/><c v="18.0"/></r>
+<r><c l="2009" r="11"/><c l="&lt; 1 year"/><c v="11"/><c v="4,003,587"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="79"/><c v="16,240,931"/><c v="0.5"/></r>
+<r><c l="5-14 years"/><c v="302"/><c v="40,843,063"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="233"/><c v="43,576,932"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="414"/><c v="40,723,342"/><c v="1.0"/></r>
+<r><c l="35-44 years"/><c v="849"/><c v="41,487,811"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="1,943"/><c v="44,867,088"/><c v="4.3"/></r>
+<r><c l="55-64 years"/><c v="3,152"/><c v="35,405,600"/><c v="8.9"/></r>
+<r><c l="65-74 years"/><c v="3,212"/><c v="21,233,099"/><c v="15.1"/></r>
+<r><c l="75-84 years"/><c v="2,693"/><c v="13,022,775"/><c v="20.7"/></r>
+<r><c l="85+ years"/><c v="1,068"/><c v="5,367,301"/><c v="19.9"/></r>
+<r><c l="2010" r="11"/><c l="&lt; 1 year"/><c v="13"/><c v="3,944,153"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="97"/><c v="16,257,209"/><c v="0.6"/></r>
+<r><c l="5-14 years"/><c v="288"/><c v="41,025,851"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="201"/><c v="43,626,342"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="356"/><c v="41,063,948"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="770"/><c v="41,070,606"/><c v="1.9"/></r>
+<r><c l="45-54 years"/><c v="1,963"/><c v="45,006,716"/><c v="4.4"/></r>
+<r><c l="55-64 years"/><c v="3,303"/><c v="36,482,729"/><c v="9.1"/></r>
+<r><c l="65-74 years"/><c v="3,271"/><c v="21,713,429"/><c v="15.1"/></r>
+<r><c l="75-84 years"/><c v="2,651"/><c v="13,061,122"/><c v="20.3"/></r>
+<r><c l="85+ years"/><c v="1,012"/><c v="5,493,433"/><c v="18.4"/></r>
+<r><c l="2011" r="11"/><c l="&lt; 1 year"/><c v="14"/><c v="3,996,537"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="107"/><c v="16,165,521"/><c v="0.7"/></r>
+<r><c l="5-14 years"/><c v="307"/><c v="41,039,048"/><c v="0.7"/></r>
+<r><c l="15-24 years"/><c v="228"/><c v="43,797,875"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="360"/><c v="41,790,498"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="782"/><c v="40,627,954"/><c v="1.9"/></r>
+<r><c l="45-54 years"/><c v="1,982"/><c v="44,718,203"/><c v="4.4"/></r>
+<r><c l="55-64 years"/><c v="3,588"/><c v="38,062,140"/><c v="9.4"/></r>
+<r><c l="65-74 years"/><c v="3,366"/><c v="22,481,738"/><c v="15.0"/></r>
+<r><c l="75-84 years"/><c v="2,501"/><c v="13,175,230"/><c v="19.0"/></r>
+<r><c l="85+ years"/><c v="1,040"/><c v="5,737,173"/><c v="18.1"/></r>
+<r><c l="2012" r="11"/><c l="&lt; 1 year"/><c v="13"/><c v="3,943,077"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="106"/><c v="16,056,267"/><c v="0.7"/></r>
+<r><c l="5-14 years"/><c v="331"/><c v="41,144,754"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="244"/><c v="43,943,905"/><c v="0.6"/></r>
+<r><c l="25-34 years"/><c v="403"/><c v="42,309,321"/><c v="1.0"/></r>
+<r><c l="35-44 years"/><c v="792"/><c v="40,516,420"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="2,013"/><c v="44,268,738"/><c v="4.5"/></r>
+<r><c l="55-64 years"/><c v="3,618"/><c v="38,586,202"/><c v="9.4"/></r>
+<r><c l="65-74 years"/><c v="3,681"/><c v="23,985,392"/><c v="15.3"/></r>
+<r><c l="75-84 years"/><c v="2,715"/><c v="13,272,634"/><c v="20.5"/></r>
+<r><c l="85+ years"/><c v="1,120"/><c v="5,887,330"/><c v="19.0"/></r>
+<r><c l="2016" r="11"/><c l="&lt; 1 year"/><c v="12"/><c v="3,970,145"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="99"/><c v="15,956,892"/><c v="0.6"/></r>
+<r><c l="5-14 years"/><c v="320"/><c v="41,048,032"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="228"/><c v="43,511,027"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="405"/><c v="44,677,243"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="801"/><c v="40,470,156"/><c v="2.0"/></r>
+<r><c l="45-54 years"/><c v="1,955"/><c v="42,786,679"/><c v="4.6"/></r>
+<r><c l="55-64 years"/><c v="3,981"/><c v="41,463,144"/><c v="9.6"/></r>
+<r><c l="65-74 years"/><c v="4,442"/><c v="28,630,330"/><c v="15.5"/></r>
+<r><c l="75-84 years"/><c v="2,991"/><c v="14,233,534"/><c v="21.0"/></r>
+<r><c l="85+ years"/><c v="1,264"/><c v="6,380,331"/><c v="19.8"/></r>
+<r><c l="2017" r="11"/><c l="&lt; 1 year"/><c v="13"/><c v="3,939,295"/><c v="Unreliable"/></r>
+<r><c l="1-4 years"/><c v="71"/><c v="15,999,565"/><c v="0.4"/></r>
+<r><c l="5-14 years"/><c v="328"/><c v="41,082,692"/><c v="0.8"/></r>
+<r><c l="15-24 years"/><c v="226"/><c v="43,250,295"/><c v="0.5"/></r>
+<r><c l="25-34 years"/><c v="415"/><c v="45,342,672"/><c v="0.9"/></r>
+<r><c l="35-44 years"/><c v="787"/><c v="40,875,370"/><c v="1.9"/></r>
+<r><c l="45-54 years"/><c v="1,826"/><c v="42,374,952"/><c v="4.3"/></r>
+<r><c l="55-64 years"/><c v="3,976"/><c v="41,995,658"/><c v="9.5"/></r>
+<r><c l="65-74 years"/><c v="4,536"/><c v="29,683,446"/><c v="15.3"/></r>
+<r><c l="75-84 years"/><c v="3,054"/><c v="14,706,551"/><c v="20.8"/></r>
+<r><c l="85+ years"/><c v="1,263"/><c v="6,468,682"/><c v="19.5"/></r>
+</data-table>
+</page>

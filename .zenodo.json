@@ -1,0 +1,19 @@
+{
+  "title": "wondercdc: request and response rules for the CDC WONDER mortality databases",
+  "upload_type": "software",
+  "version": "1.1.1",
+  "description": "<p>wondercdc is a Python library for scripted extraction from the CDC WONDER Multiple Cause of Death databases (D77, D157). It completes request documents over the request-form defaults, encodes selections according to each variable's Finder mode, validates requests, parses result tables from the XML web service and the request form, compares each response with its echoed request, reports rows hidden by suppression, classifies reconciliations with a coarser total without exposing suppressed counts, and computes directly age-standardised rates with Fay-Feuer gamma intervals. The repository also holds the request documents, live-check documents and analysis scripts for the accompanying article.</p>",
+  "creators": [
+    {"name": "Lawson McLean, Aaron", "orcid": "0000-0001-5528-6905", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"},
+    {"name": "Kahr, Julian", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"},
+    {"name": "Barthel, Chiara", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany"},
+    {"name": "Faust, Henriette", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany"},
+    {"name": "von Saß, Christiane", "affiliation": "Department of Palliative Care, Brandenburg Medical School Theodor Fontane and Faculty of Health Sciences Brandenburg, Rüdersdorf bei Berlin, Germany; Department of Palliative and Neuropalliative Care, Immanuel Clinic Rüdersdorf, University Hospital of the Brandenburg Medical School Theodor Fontane, Rüdersdorf bei Berlin, Germany"},
+    {"name": "Neumeister, Anne", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"},
+    {"name": "Senft, Christian", "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"},
+    {"name": "Kamp, Marcel A.", "affiliation": "Department of Palliative Care, Brandenburg Medical School Theodor Fontane and Faculty of Health Sciences Brandenburg, Rüdersdorf bei Berlin, Germany; Department of Palliative and Neuropalliative Care, Immanuel Clinic Rüdersdorf, University Hospital of the Brandenburg Medical School Theodor Fontane, Rüdersdorf bei Berlin, Germany"}
+  ],
+  "license": "MIT",
+  "keywords": ["CDC WONDER", "mortality", "vital statistics", "research software", "reproducibility", "data extraction", "Python"],
+  "access_right": "open"
+}

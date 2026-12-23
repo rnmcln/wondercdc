@@ -1,0 +1,293 @@
+<?xml version="1.0"?>
+<page>
+<title>Multiple Cause of Death, 1999-2020 Results Form</title>
+<request><request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D77.V1-level1</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>D77.V2-level3</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D77.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D77.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D77.M3</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V1_S</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V19</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V2</name>
+		<value>C71.9</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V23</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V27</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V51</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V52</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V6</name>
+		<value>00</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters></request>
+<other-parameters><parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>1</value>
+	</parameter><parameter code="O_aar_pop" label="Standard Population" display="false">
+		<option value="0000" label="2000 U.S. Std. Population"/>
+		<option value="1940" label="1940 U.S. Std. Million"/>
+		<option value="1970" label="1970 U.S. Std. Million"/>
+		<option value="2000" label="2000 U.S. Std. Million"/>
+		<option value="1111" label="World Std. Million (WHO 2000-2025)"/>
+		<option value="2222" label="World Std. Million (SEGI 1960)"/>
+		<value>0000</value>
+	</parameter><parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V2_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V25_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V15_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V27_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V13_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V1_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_aar" display="false">
+		<value>aar_none</value>
+	</parameter><parameter code="O_V9_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V16_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V26_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter></other-parameters>
+<data-table show-all-labels="false">
+<r><c l="1999" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,459"/><c v="279,040,168"/><c v="4.1"/></r>
+<r><c c="1"/><c dt="11,459"/><c dt="279,040,168"/><c dt="4.1"/></r>
+<r><c l="2000" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,447"/><c v="281,421,906"/><c v="4.1"/></r>
+<r><c c="1"/><c dt="11,447"/><c dt="281,421,906"/><c dt="4.1"/></r>
+<r><c l="2001" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,406"/><c v="284,968,955"/><c v="4.0"/></r>
+<r><c c="1"/><c dt="11,406"/><c dt="284,968,955"/><c dt="4.0"/></r>
+<r><c l="2002" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,609"/><c v="287,625,193"/><c v="4.0"/></r>
+<r><c c="1"/><c dt="11,609"/><c dt="287,625,193"/><c dt="4.0"/></r>
+<r><c l="2003" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,771"/><c v="290,107,933"/><c v="4.1"/></r>
+<r><c c="1"/><c dt="11,771"/><c dt="290,107,933"/><c dt="4.1"/></r>
+<r><c l="2004" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,717"/><c v="292,805,298"/><c v="4.0"/></r>
+<r><c c="1"/><c dt="11,717"/><c dt="292,805,298"/><c dt="4.0"/></r>
+<r><c l="2005" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="12,072"/><c v="295,516,599"/><c v="4.1"/></r>
+<r><c c="1"/><c dt="12,072"/><c dt="295,516,599"/><c dt="4.1"/></r>
+<r><c l="2006" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="11,834"/><c v="298,379,912"/><c v="4.0"/></r>
+<r><c c="1"/><c dt="11,834"/><c dt="298,379,912"/><c dt="4.0"/></r>
+<r><c l="2007" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="12,233"/><c v="301,231,207"/><c v="4.1"/></r>
+<r><c c="1"/><c dt="12,233"/><c dt="301,231,207"/><c dt="4.1"/></r>
+<r><c l="2008" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="12,697"/><c v="304,093,966"/><c v="4.2"/></r>
+<r><c c="1"/><c dt="12,697"/><c dt="304,093,966"/><c dt="4.2"/></r>
+<r><c l="2009" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="13,111"/><c v="306,771,529"/><c v="4.3"/></r>
+<r><c c="1"/><c dt="13,111"/><c dt="306,771,529"/><c dt="4.3"/></r>
+<r><c l="2010" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="13,196"/><c v="308,745,538"/><c v="4.3"/></r>
+<r><c c="1"/><c dt="13,196"/><c dt="308,745,538"/><c dt="4.3"/></r>
+<r><c l="2011" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="13,492"/><c v="311,591,917"/><c v="4.3"/></r>
+<r><c c="1"/><c dt="13,492"/><c dt="311,591,917"/><c dt="4.3"/></r>
+<r><c l="2012" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="14,246"/><c v="313,914,040"/><c v="4.5"/></r>
+<r><c c="1"/><c dt="14,246"/><c dt="313,914,040"/><c dt="4.5"/></r>
+<r><c l="2013" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="14,279"/><c v="316,128,839"/><c v="4.5"/></r>
+<r><c c="1"/><c dt="14,279"/><c dt="316,128,839"/><c dt="4.5"/></r>
+<r><c l="2014" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="14,881"/><c v="318,857,056"/><c v="4.7"/></r>
+<r><c c="1"/><c dt="14,881"/><c dt="318,857,056"/><c dt="4.7"/></r>
+<r><c l="2015" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,015"/><c v="321,418,820"/><c v="4.7"/></r>
+<r><c c="1"/><c dt="15,015"/><c dt="321,418,820"/><c dt="4.7"/></r>
+<r><c l="2016" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,282"/><c v="323,127,513"/><c v="4.7"/></r>
+<r><c c="1"/><c dt="15,282"/><c dt="323,127,513"/><c dt="4.7"/></r>
+<r><c l="2017" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,240"/><c v="325,719,178"/><c v="4.7"/></r>
+<r><c c="1"/><c dt="15,240"/><c dt="325,719,178"/><c dt="4.7"/></r>
+<r><c l="2018" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,357"/><c v="327,167,434"/><c v="4.7"/></r>
+<r><c c="1"/><c dt="15,357"/><c dt="327,167,434"/><c dt="4.7"/></r>
+<r><c l="2019" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,485"/><c v="328,239,523"/><c v="4.7"/></r>
+<r><c c="1"/><c dt="15,485"/><c dt="328,239,523"/><c dt="4.7"/></r>
+<r><c l="2020" r="2"/><c l="Brain, unspecified - Malignant neoplasms" cd="C71.9" cf="t"/><c v="15,736"/><c v="329,484,123"/><c v="4.8"/></r>
+<r><c c="1"/><c dt="15,736"/><c dt="329,484,123"/><c dt="4.8"/></r>
+<r><c c="2"/><c dt="293,565"/><c dt="6,746,356,647"/><c dt="4.4"/></r>
+</data-table>
+</page>

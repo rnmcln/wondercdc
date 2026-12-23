@@ -1,0 +1,71 @@
+{
+ "q01_c71_by_year_d77": {
+  "dataset": "D77",
+  "purpose": "reference total and age-adjusted rates, 1999-2020",
+  "data_rows": 22,
+  "table_sha256": "624d6b35c2f30fa818d24429bbb9bbe4e97bafaac1ad95c2efc00380b9d684c1",
+  "suppressed_rows_hidden": false,
+  "visible_deaths": 315538
+ },
+ "q02_c71_year_by_code_d77": {
+  "dataset": "D77",
+  "purpose": "correct encoding; suppressed rows hidden",
+  "data_rows": 215,
+  "suppressed_rows_hidden": true
+ },
+ "q03_c71_value_elements_d77": {
+  "dataset": "D77",
+  "purpose": "ten <value> elements under an advanced-mode Finder",
+  "data_rows": 22,
+  "table_sha256": "c4dddc3d2b6d83242e5265e485a907ed24fcf365f1b87b556cbb4231d1809db8",
+  "suppressed_rows_hidden": false,
+  "visible_deaths": 3889
+ },
+ "q04_c719_year_by_code_d77": {
+  "dataset": "D77",
+  "purpose": "response whose echo holds C71.9 only",
+  "data_rows": 22,
+  "table_sha256": "d8fc027dd2fd8625a3da02521dbbbffb5f9b178701ea0ac2019aa9292caf92b1",
+  "suppressed_rows_hidden": false,
+  "visible_deaths": 293565
+ },
+ "q05_state_grouping_refused_d77": {
+  "dataset": "D77",
+  "purpose": "location grouping refused by the web service",
+  "refused_with": [
+   "Location group by variables (B_1 through B_5) were found: D77.V9-level1"
+  ]
+ },
+ "q06_c71_year_by_age_d77": {
+  "dataset": "D77",
+  "purpose": "age-specific counts for standardisation",
+  "data_rows": 239,
+  "suppressed_rows_hidden": true
+ },
+ "q07_c71_by_year_d157": {
+  "dataset": "D157",
+  "purpose": "reference total and age-adjusted rates, 2018-2024",
+  "data_rows": 7,
+  "table_sha256": "7afa7121dc8c59fe0717f667cbe2819de958d0d07f353a3dd21c03a571d8de4d",
+  "suppressed_rows_hidden": false,
+  "visible_deaths": 122035
+ },
+ "q08_c71_year_by_code_d157": {
+  "dataset": "D157",
+  "purpose": "overlap 2018-2020 with D77",
+  "data_rows": 69,
+  "suppressed_rows_hidden": true
+ },
+ "q09_c71_year_by_age_d157": {
+  "dataset": "D157",
+  "purpose": "age-specific counts for standardisation",
+  "data_rows": 75,
+  "suppressed_rows_hidden": true
+ },
+ "q10_benign_uncertain_year_by_code_d77": {
+  "dataset": "D77",
+  "purpose": "totals that include hidden rows",
+  "data_rows": 226,
+  "suppressed_rows_hidden": true
+ }
+}

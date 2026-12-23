@@ -1,0 +1,468 @@
+<?xml version="1.0"?>
+<page>
+<title>Multiple Cause of Death, 1999-2020 Results Form</title>
+<message>Rows with zero Deaths are hidden, but the Population values in those rows are included in the totals. Use Quick Options above to show zero rows.</message>
+<message>Rows with suppressed Deaths are hidden, but the Deaths and Population values in those rows are included in the totals. Use Quick Options above to show suppressed rows.</message>
+<request><request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D77.V1-level1</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>D77.V2-level3</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D77.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D77.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D77.M3</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V1_S</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V19</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V2</name>
+		<value>D33.0
+D33.1
+D33.2
+D33.3
+D33.4
+D33.7
+D33.9
+D43.0
+D43.1
+D43.2
+D43.3
+D43.4
+D43.7
+D43.9
+D32.0
+D32.1
+D32.9
+D42.0
+D42.1
+D42.9</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V23</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V27</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V51</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V52</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V6</name>
+		<value>00</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters></request>
+<other-parameters><parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>1</value>
+	</parameter><parameter code="O_aar_pop" label="Standard Population" display="false">
+		<option value="0000" label="2000 U.S. Std. Population"/>
+		<option value="1940" label="1940 U.S. Std. Million"/>
+		<option value="1970" label="1970 U.S. Std. Million"/>
+		<option value="2000" label="2000 U.S. Std. Million"/>
+		<option value="1111" label="World Std. Million (WHO 2000-2025)"/>
+		<option value="2222" label="World Std. Million (SEGI 1960)"/>
+		<value>0000</value>
+	</parameter><parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V2_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V25_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V15_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V27_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V13_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V1_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_aar" display="false">
+		<value>aar_none</value>
+	</parameter><parameter code="O_V9_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V16_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V26_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter></other-parameters>
+<data-table show-all-labels="true">
+<r><c l="1999"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="228"/><c v="279,040,168"/><c v="0.1"/></r>
+<r><c l="1999"/><c l="Spinal meninges - Benign neoplasms" cd="D32.1" cf="t"/><c v="10"/><c v="279,040,168"/><c v="Unreliable"/></r>
+<r><c l="1999"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="586"/><c v="279,040,168"/><c v="0.2"/></r>
+<r><c l="1999"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="171"/><c v="279,040,168"/><c v="0.1"/></r>
+<r><c l="1999"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="107"/><c v="279,040,168"/><c v="0.0"/></r>
+<r><c l="1999"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,609"/><c v="279,040,168"/><c v="0.9"/></r>
+<r><c l="1999"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="48"/><c v="279,040,168"/><c v="0.0"/></r>
+<r><c l="1999"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="37"/><c v="279,040,168"/><c v="0.0"/></r>
+<r><c l="1999"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2000"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="234"/><c v="281,421,906"/><c v="0.1"/></r>
+<r><c l="2000"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="619"/><c v="281,421,906"/><c v="0.2"/></r>
+<r><c l="2000"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="202"/><c v="281,421,906"/><c v="0.1"/></r>
+<r><c l="2000"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="100"/><c v="281,421,906"/><c v="0.0"/></r>
+<r><c l="2000"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,639"/><c v="281,421,906"/><c v="0.9"/></r>
+<r><c l="2000"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="37"/><c v="281,421,906"/><c v="0.0"/></r>
+<r><c l="2000"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="31"/><c v="281,421,906"/><c v="0.0"/></r>
+<r><c l="2000"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2001"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="206"/><c v="284,968,955"/><c v="0.1"/></r>
+<r><c l="2001"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="569"/><c v="284,968,955"/><c v="0.2"/></r>
+<r><c l="2001"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="155"/><c v="284,968,955"/><c v="0.1"/></r>
+<r><c l="2001"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="115"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="2001"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,666"/><c v="284,968,955"/><c v="0.9"/></r>
+<r><c l="2001"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="22"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="2001"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="29"/><c v="284,968,955"/><c v="0.0"/></r>
+<r><c l="2001"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2002"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="213"/><c v="287,625,193"/><c v="0.1"/></r>
+<r><c l="2002"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="584"/><c v="287,625,193"/><c v="0.2"/></r>
+<r><c l="2002"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="171"/><c v="287,625,193"/><c v="0.1"/></r>
+<r><c l="2002"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="105"/><c v="287,625,193"/><c v="0.0"/></r>
+<r><c l="2002"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,502"/><c v="287,625,193"/><c v="0.9"/></r>
+<r><c l="2002"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="36"/><c v="287,625,193"/><c v="0.0"/></r>
+<r><c l="2002"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="26"/><c v="287,625,193"/><c v="0.0"/></r>
+<r><c l="2002"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2003"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="221"/><c v="290,107,933"/><c v="0.1"/></r>
+<r><c l="2003"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="604"/><c v="290,107,933"/><c v="0.2"/></r>
+<r><c l="2003"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="180"/><c v="290,107,933"/><c v="0.1"/></r>
+<r><c l="2003"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="99"/><c v="290,107,933"/><c v="0.0"/></r>
+<r><c l="2003"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,669"/><c v="290,107,933"/><c v="0.9"/></r>
+<r><c l="2003"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="35"/><c v="290,107,933"/><c v="0.0"/></r>
+<r><c l="2003"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="16"/><c v="290,107,933"/><c v="Unreliable"/></r>
+<r><c l="2003"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2004"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="244"/><c v="292,805,298"/><c v="0.1"/></r>
+<r><c l="2004"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="585"/><c v="292,805,298"/><c v="0.2"/></r>
+<r><c l="2004"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="170"/><c v="292,805,298"/><c v="0.1"/></r>
+<r><c l="2004"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="115"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="2004"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,697"/><c v="292,805,298"/><c v="0.9"/></r>
+<r><c l="2004"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="32"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="2004"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="25"/><c v="292,805,298"/><c v="0.0"/></r>
+<r><c l="2004"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2005"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="186"/><c v="295,516,599"/><c v="0.1"/></r>
+<r><c l="2005"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="547"/><c v="295,516,599"/><c v="0.2"/></r>
+<r><c l="2005"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="12"/><c v="295,516,599"/><c v="Unreliable"/></r>
+<r><c l="2005"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="147"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="2005"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="96"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="2005"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,639"/><c v="295,516,599"/><c v="0.9"/></r>
+<r><c l="2005"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="37"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="2005"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="34"/><c v="295,516,599"/><c v="0.0"/></r>
+<r><c l="2005"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2006"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="207"/><c v="298,379,912"/><c v="0.1"/></r>
+<r><c l="2006"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="586"/><c v="298,379,912"/><c v="0.2"/></r>
+<r><c l="2006"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="12"/><c v="298,379,912"/><c v="Unreliable"/></r>
+<r><c l="2006"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="150"/><c v="298,379,912"/><c v="0.1"/></r>
+<r><c l="2006"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="92"/><c v="298,379,912"/><c v="0.0"/></r>
+<r><c l="2006"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,635"/><c v="298,379,912"/><c v="0.9"/></r>
+<r><c l="2006"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="33"/><c v="298,379,912"/><c v="0.0"/></r>
+<r><c l="2006"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="30"/><c v="298,379,912"/><c v="0.0"/></r>
+<r><c l="2006"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2007"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="213"/><c v="301,231,207"/><c v="0.1"/></r>
+<r><c l="2007"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="579"/><c v="301,231,207"/><c v="0.2"/></r>
+<r><c l="2007"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="15"/><c v="301,231,207"/><c v="Unreliable"/></r>
+<r><c l="2007"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="129"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="2007"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="89"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="2007"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,565"/><c v="301,231,207"/><c v="0.9"/></r>
+<r><c l="2007"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="39"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="2007"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="20"/><c v="301,231,207"/><c v="0.0"/></r>
+<r><c l="2007"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2008"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="216"/><c v="304,093,966"/><c v="0.1"/></r>
+<r><c l="2008"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="577"/><c v="304,093,966"/><c v="0.2"/></r>
+<r><c l="2008"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="143"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="2008"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="77"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="2008"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,371"/><c v="304,093,966"/><c v="0.8"/></r>
+<r><c l="2008"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="18"/><c v="304,093,966"/><c v="Unreliable"/></r>
+<r><c l="2008"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="20"/><c v="304,093,966"/><c v="0.0"/></r>
+<r><c l="2008"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2009"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="165"/><c v="306,771,529"/><c v="0.1"/></r>
+<r><c l="2009"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="530"/><c v="306,771,529"/><c v="0.2"/></r>
+<r><c l="2009"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="16"/><c v="306,771,529"/><c v="Unreliable"/></r>
+<r><c l="2009"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="137"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="2009"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="80"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="2009"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,285"/><c v="306,771,529"/><c v="0.7"/></r>
+<r><c l="2009"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="29"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="2009"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="20"/><c v="306,771,529"/><c v="0.0"/></r>
+<r><c l="2009"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2010"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="186"/><c v="308,745,538"/><c v="0.1"/></r>
+<r><c l="2010"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="545"/><c v="308,745,538"/><c v="0.2"/></r>
+<r><c l="2010"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="10"/><c v="308,745,538"/><c v="Unreliable"/></r>
+<r><c l="2010"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="11"/><c v="308,745,538"/><c v="Unreliable"/></r>
+<r><c l="2010"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="136"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="2010"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="80"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="2010"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,292"/><c v="308,745,538"/><c v="0.7"/></r>
+<r><c l="2010"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="26"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="2010"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="25"/><c v="308,745,538"/><c v="0.0"/></r>
+<r><c l="2010"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2011"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="206"/><c v="311,591,917"/><c v="0.1"/></r>
+<r><c l="2011"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="563"/><c v="311,591,917"/><c v="0.2"/></r>
+<r><c l="2011"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="98"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="2011"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="67"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="2011"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,260"/><c v="311,591,917"/><c v="0.7"/></r>
+<r><c l="2011"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="28"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="2011"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="22"/><c v="311,591,917"/><c v="0.0"/></r>
+<r><c l="2011"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2012"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="196"/><c v="313,914,040"/><c v="0.1"/></r>
+<r><c l="2012"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="607"/><c v="313,914,040"/><c v="0.2"/></r>
+<r><c l="2012"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="14"/><c v="313,914,040"/><c v="Unreliable"/></r>
+<r><c l="2012"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="116"/><c v="313,914,040"/><c v="0.0"/></r>
+<r><c l="2012"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="77"/><c v="313,914,040"/><c v="0.0"/></r>
+<r><c l="2012"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,209"/><c v="313,914,040"/><c v="0.7"/></r>
+<r><c l="2012"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="21"/><c v="313,914,040"/><c v="0.0"/></r>
+<r><c l="2012"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="24"/><c v="313,914,040"/><c v="0.0"/></r>
+<r><c l="2012"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2013"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="232"/><c v="316,128,839"/><c v="0.1"/></r>
+<r><c l="2013"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="575"/><c v="316,128,839"/><c v="0.2"/></r>
+<r><c l="2013"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="10"/><c v="316,128,839"/><c v="Unreliable"/></r>
+<r><c l="2013"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="106"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="2013"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="63"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="2013"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,124"/><c v="316,128,839"/><c v="0.7"/></r>
+<r><c l="2013"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="24"/><c v="316,128,839"/><c v="0.0"/></r>
+<r><c l="2013"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="14"/><c v="316,128,839"/><c v="Unreliable"/></r>
+<r><c l="2013"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2014"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="196"/><c v="318,857,056"/><c v="0.1"/></r>
+<r><c l="2014"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="594"/><c v="318,857,056"/><c v="0.2"/></r>
+<r><c l="2014"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="21"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="2014"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="114"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="2014"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="48"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="2014"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,163"/><c v="318,857,056"/><c v="0.7"/></r>
+<r><c l="2014"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="25"/><c v="318,857,056"/><c v="0.0"/></r>
+<r><c l="2014"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="18"/><c v="318,857,056"/><c v="Unreliable"/></r>
+<r><c l="2014"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2015"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="284"/><c v="321,418,820"/><c v="0.1"/></r>
+<r><c l="2015"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="616"/><c v="321,418,820"/><c v="0.2"/></r>
+<r><c l="2015"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="12"/><c v="321,418,820"/><c v="Unreliable"/></r>
+<r><c l="2015"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="16"/><c v="321,418,820"/><c v="Unreliable"/></r>
+<r><c l="2015"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="112"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="2015"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="66"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="2015"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="2,036"/><c v="321,418,820"/><c v="0.6"/></r>
+<r><c l="2015"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="29"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="2015"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="21"/><c v="321,418,820"/><c v="0.0"/></r>
+<r><c l="2015"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2016"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="253"/><c v="323,127,513"/><c v="0.1"/></r>
+<r><c l="2016"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="601"/><c v="323,127,513"/><c v="0.2"/></r>
+<r><c l="2016"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="15"/><c v="323,127,513"/><c v="Unreliable"/></r>
+<r><c l="2016"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="24"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="2016"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="130"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="2016"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="59"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="2016"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="1,853"/><c v="323,127,513"/><c v="0.6"/></r>
+<r><c l="2016"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="26"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="2016"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="25"/><c v="323,127,513"/><c v="0.0"/></r>
+<r><c l="2016"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2017"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="264"/><c v="325,719,178"/><c v="0.1"/></r>
+<r><c l="2017"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="559"/><c v="325,719,178"/><c v="0.2"/></r>
+<r><c l="2017"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="22"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="2017"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="16"/><c v="325,719,178"/><c v="Unreliable"/></r>
+<r><c l="2017"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="96"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="2017"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="72"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="2017"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="1,724"/><c v="325,719,178"/><c v="0.5"/></r>
+<r><c l="2017"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="23"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="2017"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="22"/><c v="325,719,178"/><c v="0.0"/></r>
+<r><c l="2017"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2018"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="281"/><c v="327,167,434"/><c v="0.1"/></r>
+<r><c l="2018"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="631"/><c v="327,167,434"/><c v="0.2"/></r>
+<r><c l="2018"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="21"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="2018"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="25"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="2018"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="129"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="2018"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="58"/><c v="327,167,434"/><c v="0.0"/></r>
+<r><c l="2018"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="1,644"/><c v="327,167,434"/><c v="0.5"/></r>
+<r><c l="2018"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="14"/><c v="327,167,434"/><c v="Unreliable"/></r>
+<r><c l="2018"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="13"/><c v="327,167,434"/><c v="Unreliable"/></r>
+<r><c l="2018"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2019"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="309"/><c v="328,239,523"/><c v="0.1"/></r>
+<r><c l="2019"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="632"/><c v="328,239,523"/><c v="0.2"/></r>
+<r><c l="2019"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="12"/><c v="328,239,523"/><c v="Unreliable"/></r>
+<r><c l="2019"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="27"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="2019"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="87"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="2019"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="53"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="2019"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="1,510"/><c v="328,239,523"/><c v="0.5"/></r>
+<r><c l="2019"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="24"/><c v="328,239,523"/><c v="0.0"/></r>
+<r><c l="2019"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="12"/><c v="328,239,523"/><c v="Unreliable"/></r>
+<r><c l="2019"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c l="2020"/><c l="Cerebral meninges - Benign neoplasms" cd="D32.0" cf="t"/><c v="337"/><c v="329,484,123"/><c v="0.1"/></r>
+<r><c l="2020"/><c l="Meninges, unspecified - Benign neoplasms" cd="D32.9" cf="t"/><c v="636"/><c v="329,484,123"/><c v="0.2"/></r>
+<r><c l="2020"/><c l="Cerebral meninges - Uncertain neoplasms" cd="D42.0" cf="t"/><c v="21"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="2020"/><c l="Meninges, unspecified - Uncertain neoplasms" cd="D42.9" cf="t"/><c v="40"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="2020"/><c l="Brain, supratentorial - Uncertain neoplasms" cd="D43.0" cf="t"/><c v="101"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="2020"/><c l="Brain, infratentorial - Uncertain neoplasms" cd="D43.1" cf="t"/><c v="62"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="2020"/><c l="Brain, unspecified - Uncertain neoplasms" cd="D43.2" cf="t"/><c v="1,536"/><c v="329,484,123"/><c v="0.5"/></r>
+<r><c l="2020"/><c l="Spinal cord - Uncertain neoplasms" cd="D43.4" cf="t"/><c v="25"/><c v="329,484,123"/><c v="0.0"/></r>
+<r><c l="2020"/><c l="Central nervous system, unspecified - Uncertain neoplasms" cd="D43.9" cf="t"/><c v="18"/><c v="329,484,123"/><c v="Unreliable"/></r>
+<r><c l="2020"/><c c="1"/><c dt=""/><c dt=""/><c dt=""/></r>
+<r><c c="2"/><c dt=""/><c dt=""/><c dt=""/></r>
+</data-table>
+</page>

@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<page>
+<title>Processing Error</title>
+<message>Any by-variables picked from {0} need to appear in the order listed, and other by-variables can't come between them.</message>
+</page>

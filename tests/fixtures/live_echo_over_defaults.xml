@@ -1,0 +1,286 @@
+<?xml version="1.0"?>
+<page>
+<title>Multiple Cause of Death, 1999-2020 Results Form</title>
+<request><request-parameters>
+	<parameter>
+		<name>B_1</name>
+		<value>D77.V1-level1</value>
+	</parameter>
+	<parameter>
+		<name>B_2</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_3</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_4</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>B_5</name>
+		<value>*None*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>L_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>M_1</name>
+		<value>D77.M1</value>
+	</parameter>
+	<parameter>
+		<name>M_2</name>
+		<value>D77.M2</value>
+	</parameter>
+	<parameter>
+		<name>M_3</name>
+		<value>D77.M3</value>
+	</parameter>
+	<parameter>
+		<name>M_9</name>
+		<value>D77.M9</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V1_S</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>VM_D77.M6_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V1</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V10</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V11</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V12</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V13_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V15_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V16_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V17</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V19</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V2</name>
+		<value>C71.0
+C71.1
+C71.2
+C71.3
+C71.4
+C71.5
+C71.6
+C71.7
+C71.8
+C71.9</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V20</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V21</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V22</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V23</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V24</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V25</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V26_AND</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V27</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V4</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V5</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V51</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V52</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V6</name>
+		<value>00</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V7</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V8</name>
+		<value>*All*</value>
+	</parameter>
+	<parameter>
+		<name>V_D77.V9</name>
+		<value>*All*</value>
+	</parameter>
+</request-parameters></request>
+<other-parameters><parameter code="O_show_totals" label="Show Totals" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>true</value>
+	</parameter><parameter code="O_show_zeros" label="Show Zero Values" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_show_suppressed" label="Show Suppressed" display="true">
+		<option value="true" label="True"/>
+		<option value="false" label="False"/>
+		<option value="disabled" label="Disabled"/>
+		<value>false</value>
+	</parameter><parameter code="O_precision" label="Precision" display="false">
+		<option value="0" label="0"/>
+		<option value="1" label="1"/>
+		<option value="2" label="2"/>
+		<option value="3" label="3"/>
+		<option value="4" label="4"/>
+		<option value="5" label="5"/>
+		<option value="6" label="6"/>
+		<option value="7" label="7"/>
+		<option value="8" label="8"/>
+		<option value="9" label="9"/>
+		<value>1</value>
+	</parameter><parameter code="O_aar_pop" label="Standard Population" display="true">
+		<option value="0000" label="2000 U.S. Std. Population"/>
+		<option value="1940" label="1940 U.S. Std. Million"/>
+		<option value="1970" label="1970 U.S. Std. Million"/>
+		<option value="2000" label="2000 U.S. Std. Million"/>
+		<option value="1111" label="World Std. Million (WHO 2000-2025)"/>
+		<option value="2222" label="World Std. Million (SEGI 1960)"/>
+		<value>0000</value>
+	</parameter><parameter code="O_V10_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V2_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V25_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V15_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V27_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V13_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V1_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_aar" display="false">
+		<value>aar_std</value>
+	</parameter><parameter code="O_V9_fmode" display="false">
+		<value>freg</value>
+	</parameter><parameter code="O_V16_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_V26_fmode" display="false">
+		<value>fadv</value>
+	</parameter><parameter code="O_aar_enable" display="false">
+		<value>true</value>
+	</parameter><parameter code="O_show_rank" display="false">
+		<value>false</value>
+	</parameter></other-parameters>
+<data-table show-all-labels="false">
+<r><c l="1999"/><c v="2,391,399"/><c v="279,040,168"/><c v="857.0"/><c v="875.6"/><c v="4.2%"/></r>
+<r><c l="2000"/><c v="2,403,351"/><c v="281,421,906"/><c v="854.0"/><c v="869.0"/><c v="4.2%"/></r>
+<r><c l="2001"/><c v="2,416,425"/><c v="284,968,955"/><c v="848.0"/><c v="858.8"/><c v="4.3%"/></r>
+<r><c l="2002"/><c v="2,443,387"/><c v="287,625,193"/><c v="849.5"/><c v="855.9"/><c v="4.3%"/></r>
+<r><c l="2003"/><c v="2,448,288"/><c v="290,107,933"/><c v="843.9"/><c v="843.5"/><c v="4.3%"/></r>
+<r><c l="2004"/><c v="2,397,615"/><c v="292,805,298"/><c v="818.8"/><c v="813.7"/><c v="4.2%"/></r>
+<r><c l="2005"/><c v="2,448,017"/><c v="295,516,599"/><c v="828.4"/><c v="815.0"/><c v="4.3%"/></r>
+<r><c l="2006"/><c v="2,426,264"/><c v="298,379,912"/><c v="813.1"/><c v="791.8"/><c v="4.3%"/></r>
+<r><c l="2007"/><c v="2,423,712"/><c v="301,231,207"/><c v="804.6"/><c v="775.3"/><c v="4.3%"/></r>
+<r><c l="2008"/><c v="2,471,984"/><c v="304,093,966"/><c v="812.9"/><c v="774.9"/><c v="4.4%"/></r>
+<r><c l="2009"/><c v="2,437,163"/><c v="306,771,529"/><c v="794.5"/><c v="749.6"/><c v="4.3%"/></r>
+<r><c l="2010"/><c v="2,468,435"/><c v="308,745,538"/><c v="799.5"/><c v="747.0"/><c v="4.3%"/></r>
+<r><c l="2011"/><c v="2,515,458"/><c v="311,591,917"/><c v="807.3"/><c v="741.3"/><c v="4.4%"/></r>
+<r><c l="2012"/><c v="2,543,279"/><c v="313,914,040"/><c v="810.2"/><c v="732.8"/><c v="4.5%"/></r>
+<r><c l="2013"/><c v="2,596,993"/><c v="316,128,839"/><c v="821.5"/><c v="731.9"/><c v="4.6%"/></r>
+<r><c l="2014"/><c v="2,626,418"/><c v="318,857,056"/><c v="823.7"/><c v="724.6"/><c v="4.6%"/></r>
+<r><c l="2015"/><c v="2,712,630"/><c v="321,418,820"/><c v="844.0"/><c v="733.1"/><c v="4.8%"/></r>
+<r><c l="2016"/><c v="2,744,248"/><c v="323,127,513"/><c v="849.3"/><c v="728.8"/><c v="4.8%"/></r>
+<r><c l="2017"/><c v="2,813,503"/><c v="325,719,178"/><c v="863.8"/><c v="731.9"/><c v="5.0%"/></r>
+<r><c l="2018"/><c v="2,839,205"/><c v="327,167,434"/><c v="867.8"/><c v="723.6"/><c v="5.0%"/></r>
+<r><c l="2019"/><c v="2,854,838"/><c v="328,239,523"/><c v="869.7"/><c v="715.2"/><c v="5.0%"/></r>
+<r><c l="2020"/><c v="3,383,729"/><c v="329,484,123"/><c v="1,027.0"/><c v="835.4"/><c v="6.0%"/></r>
+<r><c c="1"/><c dt="56,806,341"/><c dt="6,746,356,647"/><c dt="842.0"/><c dt="775.3"/><c dt="100.0%"/></r>
+</data-table>
+</page>

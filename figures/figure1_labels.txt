@@ -1,0 +1,43 @@
+C71.0 to C71.9, underlying cause, 1999 to 2020 (100% = 315,538)
+100%
+Ten <value> elements, C71.0 first
+1.2%
+Ten <value> elements, C71.9 first
+93.0%
+93.0%
+Years 2019 and 2020, same codes (100% = 34,527)
+2019 and 2020 rows of the request by year (reference)
+100%
+Two <value> elements, 2019 first
+49.0%
+Two <value> elements, 2020 first
+51.0%
+T40.1, T40.2, T40.4, multiple cause, 1999 to 2020 (100% = 482,366)
+100%
+Three <value> elements, T40.1 first
+30.2%
+0
+0
+25
+25
+50
+50
+75
+75
+100
+100
+D77, C71.0 to C71.9 as underlying cause
+about 180 times
+56,806,341 deaths, all causes
+D76, the same codes
+about 180 times
+56,801,571 deaths, all causes
+1
+1
+10
+10
+100
+100
+figure1.pdf sha256 c8476c90d6b8a20c90fc39ccad84a866445833bc47c4c9c6bf18df4fe2efb339
+figure1.png sha256 4eebcbfc724ded8178533217aa7e8abc5b8b35bdad8832b3a2797eca2283074f
+figure1.tif sha256 01638848f40bbc10dbc2146466e501127bfc5da429526a2fa5ca8a0d8fab3151

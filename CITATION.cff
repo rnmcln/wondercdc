@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "wondercdc: request and response rules for the CDC WONDER mortality databases"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Lawson McLean"
+    given-names: "Aaron"
+    email: "aaron.lawsonmclean@med.uni-jena.de"
+    orcid: "https://orcid.org/0000-0001-5528-6905"
+  - family-names: "Kahr"
+    given-names: "Julian"
+  - family-names: "Barthel"
+    given-names: "Chiara"
+  - family-names: "Faust"
+    given-names: "Henriette"
+  - family-names: "von Saß"
+    given-names: "Christiane"
+  - family-names: "Neumeister"
+    given-names: "Anne"
+  - family-names: "Senft"
+    given-names: "Christian"
+  - family-names: "Kamp"
+    given-names: "Marcel A."
+version: 1.1.1
+license: MIT
+repository-code: "https://github.com/rnmcln/wondercdc"
+keywords:
+  - CDC WONDER
+  - mortality
+  - vital statistics
+  - reproducibility
+  - epidemiology

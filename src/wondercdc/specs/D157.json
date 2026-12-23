@@ -1,0 +1,281 @@
+{
+ "code": "D157",
+ "label": "Multiple Cause of Death, 2018-2024, Single Race",
+ "variables": {
+  "D157.V1": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "Year/Month",
+   "levels": [
+    "D157.V1-level1",
+    "D157.V1-level2"
+   ],
+   "location": false
+  },
+  "D157.V10": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "Census Regions",
+   "levels": [
+    "D157.V10-level1",
+    "D157.V10-level2",
+    "D157.V10-level3",
+    "D157.V10-level4"
+   ],
+   "location": true
+  },
+  "D157.V11": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "2006 Urbanization",
+   "levels": [],
+   "location": true
+  },
+  "D157.V12": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "UCD - ICD-10 130 Cause List (Infants)",
+   "levels": [],
+   "location": false
+  },
+  "D157.V13": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "MCD - ICD-10 Codes",
+   "levels": [
+    "D157.V13-level1",
+    "D157.V13-level2",
+    "D157.V13-level3"
+   ],
+   "location": false
+  },
+  "D157.V15": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "MCD - ICD-10 113 Cause List",
+   "levels": [],
+   "location": false
+  },
+  "D157.V16": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "MCD - ICD-10 130 Cause List (Infants)",
+   "levels": [],
+   "location": false
+  },
+  "D157.V17": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Hispanic Origin",
+   "levels": [],
+   "location": false
+  },
+  "D157.V18": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "2023 Urbanization",
+   "levels": [],
+   "location": true
+  },
+  "D157.V19": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "2013 Urbanization",
+   "levels": [],
+   "location": true
+  },
+  "D157.V2": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "UCD - ICD-10 Codes",
+   "levels": [
+    "D157.V2-level1",
+    "D157.V2-level2",
+    "D157.V2-level3"
+   ],
+   "location": false
+  },
+  "D157.V20": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Autopsy",
+   "levels": [],
+   "location": false
+  },
+  "D157.V21": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Place of Death",
+   "levels": [],
+   "location": false
+  },
+  "D157.V22": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "UCD - Injury Intent",
+   "levels": [],
+   "location": false
+  },
+  "D157.V23": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "UCD - Injury Mechanism & All Other Leading Causes",
+   "levels": [],
+   "location": false
+  },
+  "D157.V24": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Weekday",
+   "levels": [],
+   "location": false
+  },
+  "D157.V25": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "UCD - Drug/Alcohol Induced Causes",
+   "levels": [
+    "D157.V25-level1",
+    "D157.V25-level2"
+   ],
+   "location": false
+  },
+  "D157.V26": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "MCD - Drug/Alcohol Induced Causes",
+   "levels": [
+    "D157.V26-level1",
+    "D157.V26-level2"
+   ],
+   "location": false
+  },
+  "D157.V27": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "HHS Regions",
+   "levels": [
+    "D157.V27-level1",
+    "D157.V27-level2",
+    "D157.V27-level3"
+   ],
+   "location": true
+  },
+  "D157.V28": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "UCD - 15 Leading Causes of Death",
+   "levels": [],
+   "location": false
+  },
+  "D157.V29": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "UCD - 15 Leading Causes of Death (Infants)",
+   "levels": [],
+   "location": false
+  },
+  "D157.V30": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "US-Mexico Border Regions",
+   "levels": [
+    "D157.V30-level1",
+    "D157.V30-level2",
+    "D157.V30-level3"
+   ],
+   "location": true
+  },
+  "D157.V31": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "US-Mexico Border State Areas",
+   "levels": [
+    "D157.V31-level1",
+    "D157.V31-level2"
+   ],
+   "location": true
+  },
+  "D157.V4": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "UCD - ICD-10 113 Cause List",
+   "levels": [],
+   "location": false
+  },
+  "D157.V42": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Single Race 6",
+   "levels": [],
+   "location": false
+  },
+  "D157.V43": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Single Race 15",
+   "levels": [],
+   "location": false
+  },
+  "D157.V44": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Single/Multi Race 31",
+   "levels": [],
+   "location": false
+  },
+  "D157.V45": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Education",
+   "levels": [],
+   "location": false
+  },
+  "D157.V5": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Ten-Year Age Groups",
+   "levels": [],
+   "location": false
+  },
+  "D157.V51": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Five-Year Age Groups",
+   "levels": [],
+   "location": false
+  },
+  "D157.V52": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Single-Year Ages",
+   "levels": [],
+   "location": false
+  },
+  "D157.V6": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Infant Age Groups",
+   "levels": [],
+   "location": false
+  },
+  "D157.V7": {
+   "finder": false,
+   "hierarchical": false,
+   "label": "Sex",
+   "levels": [],
+   "location": false
+  },
+  "D157.V9": {
+   "finder": true,
+   "hierarchical": true,
+   "label": "States",
+   "levels": [
+    "D157.V9-level1",
+    "D157.V9-level2"
+   ],
+   "location": true
+  }
+ },
+ "vintage": "2024"
+}
